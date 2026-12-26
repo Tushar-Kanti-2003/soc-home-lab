@@ -1,0 +1,16 @@
+# secrets: never commit these
+.env
+*.pem
+*.key
+*.crt
+*.p12
+client.keys
+*password*
+*credentials*
+
+# captures and machine images
+*.pcap
+*.pcapng
+*.vdi
+*.vmdk
+*.iso
